@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Hery Gunawan</title>
+    <style>
+        /* Reset dan font dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: #fff;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Gradient keren dari biru ke ungu */
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+        }
+        
+        /* Efek background animasi */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://source.unsplash.com/featured/?cybersecurity,technology') no-repeat center center/cover; /* Gambar latar dari Unsplash untuk tema cybersecurity */
+            opacity: 0.1;
+            z-index: -1;
+        }
+        
+        /* Container utama */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.5); /* Overlay semi-transparan untuk kontras */
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px); /* Efek blur untuk kesan modern */
+            animation: fadeIn 1s ease-in-out;
+        }
+        
+        /* Animasi fade-in */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Judul */
+        h1 {
+            font-size: 3rem;
+            text-align: center;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4); /* Gradient warna untuk judul */
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        /* Paragraf */
+        p {
+            font-size: 1.2rem;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.1);
+            box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.2);
+        }
+        
+        /* Responsivitas */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            p {
+                font-size: 1rem;
+                padding: 15px;
+            }
+            .container {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="about">
+        <div class="container">
+            <h1 class="text-center">ABOUT</h1>
+            <p class="text-center">Hery Gunawan adalah seorang mahasiswa Teknik Informatika yang memiliki minat besar di bidang cybersecurity. Ia berasal dari desa dan merantau ke kota untuk mengejar impiannya menjadi ahli di dunia teknologi, khususnya dalam melindungi generasi muda dari ancaman digital.</p>
+        </div>
+    </section>
+</body>
+</html>
